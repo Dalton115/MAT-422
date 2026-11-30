@@ -1,6 +1,6 @@
 # Predicting Abalone Age from Physical Measurements
 
-Notes: Used Claude to help format and debug python code for the project, Initial link uploaded 11/29, early updates including first versions of the code and report early on 11/30.
+Notes: Used Claude to help format and debug python code for the project, Initial link uploaded 11/29, early updates including full versions of the code and report early on 11/30.
 
 Final project paper and code. Author: Dalton Yu.
 
